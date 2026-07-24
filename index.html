@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Инструменты под рукой — аренда инструмента в Перми</title>
+  <meta name="description" content="Аренда и прокат инструмента в Перми. Перфораторы, болгарки, дрели, генераторы и другое оборудование. ул. Льва Шатрова, 2. Ежедневно 09:00–19:00." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#how">Как арендовать</a>
+        <a href="#conditions">Условия</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="tel:+79922286277" class="phone-link" aria-label="Позвонить: +7 992 228-62-77">
+          <span class="phone-ico" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M3 2.5h3l1.2 3-1.7 1.2a9 9 0 004.1 4.1l1.2-1.7 3 1.2v3c0 .7-.6 1.3-1.3 1.2A11.5 11.5 0 013 3.8 1.3 1.3 0 013 2.5z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="phone-num">+7 992 228-62-77</span>
+        </a>
+        <a href="#contacts" class="btn btn-primary btn-sm">Арендовать</a>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#catalog">Каталог</a>
+      <a href="#how">Как арендовать</a>
+      <a href="#conditions">Условия</a>
+      <a href="#contacts">Контакты</a>
+      <a href="tel:+79922286277" class="btn btn-primary">Позвонить</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero-tools-bg" aria-hidden="true">
+        <svg class="tool-deco tool-deco-1" width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M14 7h3a3 3 0 100 6h-3M14 7v10M14 7H9a3 3 0 100 6h5"/>
+          <circle cx="18" cy="10" r="1.5"/>
+        </svg>
+        <svg class="tool-deco tool-deco-2" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/>
+          <path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>
+        </svg>
+        <svg class="tool-deco tool-deco-3" width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M3 20l9-9M12 11l2-2 4 4-2 2M16 7l3-3 1 1-3 3"/>
+          <path d="M3 20l2-1"/>
+        </svg>
+        <svg class="tool-deco tool-deco-4" width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <rect x="3" y="9" width="18" height="6" rx="1"/>
+          <path d="M6 9V6h4v3M14 9V5h4v4"/>
+          <circle cx="7" cy="12" r="1"/><circle cx="17" cy="12" r="1"/>
+        </svg>
+        <svg class="tool-deco tool-deco-5" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M12 2v6M9 8h6l-1 4h-4l-1-4zM10 12v8h4v-8"/>
+        </svg>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Прокат инструмента · Пермь</span>
+          <h1 class="hero-title">Инструмент, который<br /><span class="hl">всегда под рукой</span></h1>
+          <p class="hero-sub">
+            Аренда строительного и ремонтного оборудования в Свердловском районе.
+            Выдаём проверенную технику посуточно — без переплат и лишних формальностей.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary">Смотреть каталог</a>
+            <a href="#contacts" class="btn btn-ghost">Как добраться →</a>
+          </div>
+
+          <ul class="hero-facts" aria-label="Краткие факты">
+            <li>
+              <span class="fact-val">300+</span>
+              <span class="fact-label">позиций оборудования</span>
+            </li>
+            <li>
+              <span class="fact-val">09:00–19:00</span>
+              <span class="fact-label">ежедневно, без выходных</span>
+            </li>
+            <li>
+              <span class="fact-val">5,0</span>
+              <span class="fact-label">рейтинг на 2GIS</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-card" aria-label="Контакты для быстрой аренды">
+          <div class="hero-card-top">
+            <span class="badge">Работаем сегодня</span>
+            <p class="hero-card-title">Звоните — подберём инструмент за 5 минут</p>
+          </div>
+          <a href="tel:+79922286277" class="hero-phone">+7 992 228-62-77</a>
+          <dl class="hero-info">
+            <div>
+              <dt>Адрес</dt>
+              <dd>ул. Льва Шатрова, 2, 1 этаж<br/>Свердловский район, Пермь</dd>
+            </div>
+            <div>
+              <dt>Часы работы</dt>
+              <dd>Ежедневно<br/>09:00 – 19:00</dd>
+            </div>
+          </dl>
+          <a href="#contacts" class="btn btn-primary btn-block">Оставить заявку</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== CATALOG ===== -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Каталог</span>
+          <h2 class="section-title">Категории оборудования</h2>
+          <p class="section-lead">Полный перечень и цены наполним позже. Сейчас — структура каталога, по которому будет удобно искать нужный инструмент.</p>
+        </div>
+
+        <div class="cat-grid">
+          <a href="#contacts" class="cat-card">
+            <div class="cat-ico" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+                <rect x="13" y="3" width="8" height="20" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M10 23h14l-2 6H12l-2-6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <circle cx="17" cy="10" r="1.4" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="cat-name">Перфораторы</h3>
+            <p class="cat-desc">Для бетона, кирпича и камня. SDS-plus и SDS-max.</p>
+            <span class="cat-meta">от 500 ₽/сутки</span>
+          </a>
+
+          <a href="#contacts" class="cat-card">
+            <div class="cat-ico" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+                <circle cx="17" cy="17" r="9" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="17" cy="17" r="3" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M17 4v5M17 25v5M4 17h5M25 17h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="cat-name">Болгарки (УШМ)</h3>
+            <p class="cat-desc">Резка металла и бетона. Диски 125–230 мм.</p>
+            <span class="cat-meta">от 350 ₽/сутки</span>
+          </a>
+
+          <a href="#contacts" class="cat-card">
+            <div class="cat-ico" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+                <rect x="6" y="11" width="16" height="8" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M22 13l6-2v8l-6-2" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M10 19v4h8v-4" stroke="currentColor" stroke-width="1.8"/>
+              </svg>
+            </div>
+            <h3 class="cat-name">Дрели и шуруповёрты</h3>
+            <p class="cat-desc">Сетевые и аккумуляторные. Ударные и безударные.</p>
+            <span class="cat-meta">от 300 ₽/сутки</span>
+          </a>
+
+          <a href="#contacts" class="cat-card">
+            <div class="cat-ico" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+                <rect x="5" y="10" width="24" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M11 14h6M11 18h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M14 24v3M20 24v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="cat-name">Генераторы</h3>
+            <p class="cat-desc">Бензиновые и дизельные. Резервное питание на объекте.</p>
+            <span class="cat-meta">от 900 ₽/сутки</span>
+          </a>
+
+          <a href="#contacts" class="cat-card">
+            <div class="cat-ico" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+                <path d="M17 4l10 5v8c0 6-4 10-10 13-6-3-10-7-10-13V9l10-5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M17 10v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="cat-name">Сварочное оборудование</h3>
+            <p class="cat-desc">Инверторы, маски, кабели. Для ручной дуговой сварки.</p>
+            <span class="cat-meta">от 600 ₽/сутки</span>
+          </a>
+
+          <a href="#contacts" class="cat-card">
+            <div class="cat-ico" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+                <rect x="4" y="14" width="26" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M8 24v3M26 24v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M9 14V9h16v5" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="11" cy="19" r="1.5" fill="currentColor"/>
+                <circle cx="23" cy="19" r="1.5" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="cat-name">Строительная техника</h3>
+            <p class="cat-desc">Бетоносмесители, виброплиты, тепловые пушки.</p>
+            <span class="cat-meta">от 700 ₽/сутки</span>
+          </a>
+
+          <a href="#contacts" class="cat-card">
+            <div class="cat-ico" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+                <rect x="4" y="6" width="26" height="22" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M4 12h26" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="8" cy="9" r="1" fill="currentColor"/>
+                <circle cx="11" cy="9" r="1" fill="currentColor"/>
+                <path d="M10 18h14M10 22h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="cat-name">Измерительный инструмент</h3>
+            <p class="cat-desc">Лазерные нивелиры, дальномеры, тепловизоры.</p>
+            <span class="cat-meta">от 400 ₽/сутки</span>
+          </a>
+
+          <a href="#contacts" class="cat-card cat-card-more">
+            <div class="cat-ico" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+                <path d="M14 7H8a2 2 0 00-2 2v18a2 2 0 002 2h18a2 2 0 002-2v-6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M19 7h8v8M27 7L16 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="cat-name">Другое оборудование</h3>
+            <p class="cat-desc">Не нашли нужное? Позвоните — скорее всего оно у нас есть.</p>
+            <span class="cat-meta">уточняйте по телефону</span>
+          </a>
+        </div>
+
+        <p class="cat-note">* Цены и наличие предварительные — наполнение каталога в работе. Актуальную информацию confirmируйте по телефону.</p>
+      </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="section section-alt" id="how">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Как арендовать</span>
+          <h2 class="section-title">Четыре шага от звонка до работы</h2>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">01</span>
+            <h3 class="step-title">Звонок или заявка</h3>
+            <p class="step-text">Сообщаете, какой инструмент нужен и на какой срок. Подбираем подходящую модель.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">02</span>
+            <h3 class="step-title">Бронирование</h3>
+            <p class="step-text">Фиксируем инструмент за вами на нужные даты. Можно приехать в этот же день.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">03</span>
+            <h3 class="step-title">Оформление</h3>
+            <p class="step-text">Паспорт + договор аренды. Оплачиваете срок и оставляете залог за технику.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">04</span>
+            <h3 class="step-title">Выдача и работа</h3>
+            <p class="step-text">Проверяем инструмент вместе с вами, выдаём и принимаем обратно по окончании.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== CONDITIONS ===== -->
+    <section class="section" id="conditions">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Условия</span>
+          <h2 class="section-title">Что нужно знать перед арендой</h2>
+        </div>
+
+        <div class="cond-grid">
+          <div class="cond-card">
+            <h3 class="cond-title">Документы</h3>
+            <p class="cond-text">Паспорт гражданина РФ. Для юридических лиц — реквизиты и доверенность представителя.</p>
+          </div>
+          <div class="cond-card">
+            <h3 class="cond-title">Залог</h3>
+            <p class="cond-text">Зависит от стоимости инструмента. Возвращается полностью при сдаче техники в исправном состоянии.</p>
+          </div>
+          <div class="cond-card">
+            <h3 class="cond-title">Оплата</h3>
+            <p class="cond-text">Посуточная. Оплата за фактический срок аренды — наличными или переводом.</p>
+          </div>
+          <div class="cond-card">
+            <h3 class="cond-title">Доставка</h3>
+            <p class="cond-text">Самовывоз с ул. Льва Шатрова, 2. Возможна доставка по Перми — уточняйте по телефону.</p>
+          </div>
+          <div class="cond-card">
+            <h3 class="cond-title">Ответственность</h3>
+            <p class="cond-text">При поломке по вине арендатора — компенсация ремонта. Естественный износ не учитывается.</p>
+          </div>
+          <div class="cond-card">
+            <h3 class="cond-title">Продление</h3>
+            <p class="cond-text">Если нужно дольше — позвоните заранее. Продлим аренду без повторного оформления.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="reviews-head">
+          <div>
+            <span class="eyebrow">Отзывы клиентов</span>
+            <h2 class="section-title">Нам доверяют — 5,0 из 5</h2>
+          </div>
+          <div class="reviews-rating" aria-label="Рейтинг 5 из 5 на основе 22 оценок">
+            <span class="rate-stars" aria-hidden="true">★★★★★</span>
+            <span class="rate-num">5,0</span>
+            <span class="rate-source">22 оценки · 17 отзывов на 2GIS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-label="Лента отзывов">
+        <div class="marquee-track" id="marquee-track">
+          <!-- Карточки отзывов вставляются двумя копиями для бесшовной анимации -->
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#FF6B35">РС</span>
+              <div>
+                <span class="review-author">Рафис Сунгатуллин</span>
+                <span class="review-source">2GIS</span>
+              </div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Большой выбор инструмента, брал мотобур, всё отлично работает, дыры под столбы пробурил. Спасибо ребятам за помощь в выборе. Всем рекомендую.</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#0A2540">АЦ</span>
+              <div>
+                <span class="review-author">Александр Цевелев</span>
+                <span class="review-source">2GIS</span>
+              </div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Брали болгарку, штраборез и паяльник для полипропиленовых труб — весь инструмент исправный. Ребята всё объясняют. Приду ещё раз.</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#16a34a">ДО</span>
+              <div>
+                <span class="review-author">Дмитрий Окунев</span>
+                <span class="review-source">2GIS</span>
+              </div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Брал сабельную пилу. Инструмент исправный и в хорошем состоянии. Благодарю за оказанный сервис.</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#ffb020">ВВ</span>
+              <div>
+                <span class="review-author">Виталий Вострокнутов</span>
+                <span class="review-source">2GIS</span>
+              </div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Воспользовался инструментом — в хорошем состоянии, и цена устраивает.</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#FF6B35">ВГ</span>
+              <div>
+                <span class="review-author">Валерий Газиев</span>
+                <span class="review-source">2GIS</span>
+              </div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Брал в прокат отбойный молоток, сломал 2 проёма для дверей — работает отлично.</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#0A2540">ТС</span>
+              <div>
+                <span class="review-author">Татьяна Сунгатуллина</span>
+                <span class="review-source">2GIS</span>
+              </div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">С мужем взяли перфоратор, нужно было повесить кухонные шкафы. Всё отлично! Всегда проконсультируют и подскажут 🔥</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#16a34a">АЧ</span>
+              <div>
+                <span class="review-author">Александр Чураков</span>
+                <span class="review-source">2GIS</span>
+              </div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Отлично, что рядом с домом открылся этот прокат. Парням респект — всё показали, рассказали, что лучше взять.</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#ffb020">ИС</span>
+              <div>
+                <span class="review-author">Ибрагим Самедов</span>
+                <span class="review-source">2GIS</span>
+              </div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Мужики, спасибо за консультацию и верный подбор инструмента. Рекомендую!</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#FF6B35">РГ</span>
+              <div>
+                <span class="review-author">Ринат Галимов</span>
+                <span class="review-source">2GIS</span>
+              </div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Богатый ассортимент инструментов, с владельцем можно договориться.</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#0A2540">АЛ</span>
+              <div>
+                <span class="review-author">Александр Л.</span>
+                <span class="review-source">2GIS</span>
+              </div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Делал ремонт, взял необходимый инструмент и остался доволен. Инструмент в хорошем состоянии, мужики всегда подскажут, что к чему.</p>
+          </article>
+
+          <!-- Дубликат для бесшовного цикла -->
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#FF6B35">РС</span>
+              <div><span class="review-author">Рафис Сунгатуллин</span><span class="review-source">2GIS</span></div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Большой выбор инструмента, брал мотобур, всё отлично работает, дыры под столбы пробурил. Спасибо ребятам за помощь в выборе. Всем рекомендую.</p>
+          </article>
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#0A2540">АЦ</span>
+              <div><span class="review-author">Александр Цевелев</span><span class="review-source">2GIS</span></div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Брали болгарку, штраборез и паяльник для полипропиленовых труб — весь инструмент исправный. Ребята всё объясняют. Приду ещё раз.</p>
+          </article>
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#16a34a">ДО</span>
+              <div><span class="review-author">Дмитрий Окунев</span><span class="review-source">2GIS</span></div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Брал сабельную пилу. Инструмент исправный и в хорошем состоянии. Благодарю за оказанный сервис.</p>
+          </article>
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#ffb020">ВВ</span>
+              <div><span class="review-author">Виталий Вострокнутов</span><span class="review-source">2GIS</span></div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Воспользовался инструментом — в хорошем состоянии, и цена устраивает.</p>
+          </article>
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#FF6B35">ВГ</span>
+              <div><span class="review-author">Валерий Газиев</span><span class="review-source">2GIS</span></div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Брал в прокат отбойный молоток, сломал 2 проёма для дверей — работает отлично.</p>
+          </article>
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#0A2540">ТС</span>
+              <div><span class="review-author">Татьяна Сунгатуллина</span><span class="review-source">2GIS</span></div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">С мужем взяли перфоратор, нужно было повесить кухонные шкафы. Всё отлично! Всегда проконсультируют и подскажут 🔥</p>
+          </article>
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#16a34a">АЧ</span>
+              <div><span class="review-author">Александр Чураков</span><span class="review-source">2GIS</span></div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Отлично, что рядом с домом открылся этот прокат. Парням респект — всё показали, рассказали, что лучше взять.</p>
+          </article>
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#ffb020">ИС</span>
+              <div><span class="review-author">Ибрагим Самедов</span><span class="review-source">2GIS</span></div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Мужики, спасибо за консультацию и верный подбор инструмента. Рекомендую!</p>
+          </article>
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#FF6B35">РГ</span>
+              <div><span class="review-author">Ринат Галимов</span><span class="review-source">2GIS</span></div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Богатый ассортимент инструментов, с владельцем можно договориться.</p>
+          </article>
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="review-avatar" style="--bg:#0A2540">АЛ</span>
+              <div><span class="review-author">Александр Л.</span><span class="review-source">2GIS</span></div>
+              <span class="review-stars" aria-hidden="true">★★★★★</span>
+            </div>
+            <p class="review-text">Делал ремонт, взял необходимый инструмент и остался доволен. Инструмент в хорошем состоянии, мужики всегда подскажут, что к чему.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTS ===== -->
+    <section class="section section-alt" id="contacts">
+      <div class="container contacts-grid">
+        <div class="contacts-copy">
+          <span class="eyebrow">Контакты</span>
+          <h2 class="section-title">Свяжитесь с нами</h2>
+          <p class="section-lead">Позвоните — ответим на вопросы и забронируем инструмент. Или оставьте заявку, перезвоним в течение рабочего дня.</p>
+
+          <ul class="contacts-list">
+            <li>
+              <span class="c-ico" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 3h3l1.5 3.7-2 1.4a10 10 0 005.4 5.4l1.4-2L19 13v3c0 .8-.7 1.5-1.5 1.4A13 13 0 014 4.5 1.5 1.5 0 014 3z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <span class="c-label">Телефон</span>
+                <a href="tel:+79922286277" class="c-value">+7 992 228-62-77</a>
+              </div>
+            </li>
+            <li>
+              <span class="c-ico" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2a6 6 0 00-6 6c0 4.5 6 10 6 10s6-5.5 6-10a6 6 0 00-6-6z" stroke="currentColor" stroke-width="1.4"/><circle cx="10" cy="8" r="2" stroke="currentColor" stroke-width="1.4"/></svg>
+              </span>
+              <div>
+                <span class="c-label">Адрес</span>
+                <span class="c-value">ул. Льва Шатрова, 2, 1 этаж<br/>Свердловский район, Пермь, 614064</span>
+              </div>
+            </li>
+            <li>
+              <span class="c-ico" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.4"/><path d="M10 6v4l2.5 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </span>
+              <div>
+                <span class="c-label">Часы работы</span>
+                <span class="c-value">Ежедневно, 09:00 – 19:00</span>
+              </div>
+            </li>
+            <li>
+              <span class="c-ico" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M11 2.5L4 11h5l-1 6.5L16 9h-5l1-6.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <span class="c-label">Мы в сети</span>
+                <a href="https://vk.ru/instruments_lvasatrova2" target="_blank" rel="noopener" class="c-value c-link">ВКонтакте ↗</a>
+                <a href="https://2gis.ru/perm/firm/70000001095640393" target="_blank" rel="noopener" class="c-value c-link">2GIS ↗</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="rent-form" novalidate>
+          <h3 class="form-title">Оставить заявку</h3>
+          <p class="form-sub">Заполните — перезвоним и подберём инструмент.</p>
+
+          <label class="field">
+            <span class="field-label">Имя</span>
+            <input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться" required />
+          </label>
+          <label class="field">
+            <span class="field-label">Телефон</span>
+            <input type="tel" name="phone" autocomplete="tel" placeholder="+7 ___ ___-__-__" required />
+          </label>
+          <label class="field">
+            <span class="field-label">Что нужно (необязательно)</span>
+            <textarea name="message" rows="3" placeholder="Например: перфоратор на 2 дня"></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary btn-block">Отправить заявку</button>
+          <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+          <p class="form-success" id="form-success" hidden>Спасибо! Заявка отправлена — мы перезвоним.</p>
+        </form>
+      </div>
+
+      <div class="container">
+        <div class="map-widget">
+          <iframe
+            src="https://yandex.ru/map-widget/v1/?text=Пермь%2C%20улица%20Льва%20Шатрова%2C%202&ll=57.987285%2C56.258944&z=17&pt=57.987285%2C56.258944%2Cpm2rdm&l=map"
+            title="Инструменты под рукой на карте — ул. Льва Шатрова, 2, Пермь"
+            allowfullscreen="true"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo logo-sm">
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+              <rect x="1" y="1" width="26" height="26" rx="5" fill="var(--navy)"/>
+              <path d="M9 14l3.2 3.2L19 10.4" stroke="var(--orange)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="logo-text">
+            <span class="logo-name">Инструменты</span>
+            <span class="logo-sub">под рукой</span>
+          </span>
+        </span>
+        <p class="footer-tag">Аренда строительного и ремонтного инструмента в Перми.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Подвал">
+        <a href="#catalog">Каталог</a>
+        <a href="#how">Как арендовать</a>
+        <a href="#conditions">Условия</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="footer-contacts">
+        <a href="tel:+79922286277" class="footer-phone">+7 992 228-62-77</a>
+        <p>ул. Льва Шатрова, 2, Пермь</p>
+        <p>Ежедневно, 09:00 – 19:00</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Инструменты под рукой</span>
+      <span class="footer-dev">Оболочка сайта · наполнение в работе</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
